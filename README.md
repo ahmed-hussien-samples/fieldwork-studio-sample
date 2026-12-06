@@ -26,3 +26,5 @@ Static host without Node:
 
 `lib/content.ts` holds projects, services and numbers in both languages. Case studies are
 data-driven: adding an entry adds its page and its row in the work list.
+
+Pages deploys from the site zip in the repo root.
